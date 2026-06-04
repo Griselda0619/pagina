@@ -1,0 +1,79 @@
+h1{
+
+color:rgb(255, 0, 0);
+font-size:45px;
+font-family:'Arial'; 
+}
+h2{
+
+color:rgb(37, 164, 56);
+font-size:35px;
+}
+h3{
+
+color:rgb(238, 1, 255);
+font-size:30px;
+}
+
+p{
+
+    color:rgb(255, 6, 205);
+    font-size:20px;
+}
+
+img{ 
+    width:350px;
+    height:250px;
+    margin: 20px;
+    border-radius: 50px;
+    border:10px double #84f52753; 
+}
+
+video{ 
+    width:350px;
+    height:250px;
+    margin: 20px;
+    border-radius: 50px;
+    border:10px double #84f527d3; 
+
+}
+
+body{
+    background: url("../imagenes/fondo.jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+div{ 
+width: 75%;
+background: rgba(71, 229, 35, 0.636);
+margin: 25px;
+padding: 5px;
+border: 5px solid rgba(27, 204, 65, 0.459) ;
+}
+
+a{
+font-size: 30px;
+text-decoration: none;
+margin: 20px;
+background: rgba(111, 53, 192, 0.488) ;
+padding: 15px;
+display: inline-block;
+color: rgba(14, 15, 14, 0.815);
+box-shadow: 8px 8px 8px rgba(32, 147, 143, 0.812);
+}
+
+a:hover{
+box-shadow: 4px 4px 4px rgba(32, 196, 109, 0.818) ;
+background: rgba(70, 189, 84, 0.937) ;
+color: rgba(1, 7, 2, 0.733) ;
+}
+
+
+a:active{
+box-shadow: none;
+background: rgba(25, 124, 185, 0.823) ;
+color: black;
+
+}
